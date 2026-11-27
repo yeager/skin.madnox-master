@@ -4,12 +4,12 @@
 # Addon Provider: Team Madnox
 msgid ""
 msgstr ""
-"Project-Id-Version: madnox swedish\n"
-"POT-Creation-Date: \n"
-"PO-Revision-Date: \n"
-"Last-Translator: Daniel Nylander <github@danielnylander.se>\n"
-"Language-Team: sv\n"
-"Language: sv\n"
+"Project-Id-Version: skin.madnox.redux\n"
+"POT-Creation-Date: 2026-11-27 17:30+0100\n"
+"PO-Revision-Date: 2026-11-27 17:30+0100\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>\n"
+"Language-Team: Swedish\n"
+"Language: sv_SE\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -34,7 +34,7 @@ msgstr "Spelas nu"
 #: /16x9/SmartPlaylistEditor.xml
 msgctxt "#31003"
 msgid "Order"
-msgstr "Order"
+msgstr "Sortering"
 
 #: /16x9/Includes_MediaMenu.xml
 msgctxt "#31004"
@@ -64,7 +64,7 @@ msgstr "Flera bilder"
 #: /16x9/Includes_MediaMenu.xml
 msgctxt "#31009"
 msgid "Music discart fallback"
-msgstr "Musik discart fallback"
+msgstr "Reservbild för musikskivor"
 
 #: /16x9/SmartPlaylistEditor.xml
 msgctxt "#31010"
@@ -84,7 +84,7 @@ msgstr "Avslutad"
 #: /16x9/Variables.xml
 msgctxt "#31013"
 msgid "TBD"
-msgstr "TBD"
+msgstr "Ej fastställt"
 
 #: /16x9/Variables.xml
 msgctxt "#31014"
@@ -114,12 +114,12 @@ msgstr "Återställ huvudmenyn"
 #: /16x9/SkinSettings.xml
 msgctxt "#31019"
 msgid "Show scroll letter"
-msgstr "Visa rullningsbrev"
+msgstr "Visa bokstav vid bläddring"
 
 #: /16x9/SkinSettings.xml
 msgctxt "#31020"
 msgid "Dim screen on dialog popup"
-msgstr "Dimma skärmen i dialogrutan"
+msgstr "Dämpa skärmen när en dialogruta visas"
 
 #: /16x9/Home.xml /16x9/Includes_MediaMenu.xml
 msgctxt "#31021"
@@ -229,7 +229,7 @@ msgstr "Huvudmeny"
 #: /16x9/SkinSettings.xml /16x9/Includes_MediaMenu.xml /16x9/Custom_1110_Colors.xml
 msgctxt "#31042"
 msgid "Top bar"
-msgstr ""
+msgstr "Toppfält"
 
 #: /16x9/Includes_MediaMenu.xml
 msgctxt "#31043"
@@ -2154,7 +2154,7 @@ msgstr "Aktivera mediaflaggor för färg, HDR, bitdjup och språk."
 #: /16x9/Includes_Settings.xml
 msgctxt "#31943"
 msgid "Audio cd art fallback skin wide."
-msgstr ""
+msgstr "Reservbild för ljudskivor (bred vy)"
 
 #: /16x9/Includes_Settings.xml
 msgctxt "#31944"
